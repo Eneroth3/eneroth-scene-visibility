@@ -21,7 +21,7 @@ module Eneroth
 
     EXTENSION.creator     = "Christina Eneroth"
     EXTENSION.description = "Control entity visibility on a per scene basis."
-    EXTENSION.version     = "1.0.3"
+    EXTENSION.version     = "1.0.4"
     EXTENSION.copyright   = "Copyright 2019-2026, Christina Eneroth"
     Sketchup.register_extension(EXTENSION, true)
   end
